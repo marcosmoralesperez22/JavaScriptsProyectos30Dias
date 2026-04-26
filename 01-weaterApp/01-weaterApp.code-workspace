@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "01-weaterApp",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "01-weaterApp"
+	}
+}
